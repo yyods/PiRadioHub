@@ -1,0 +1,11 @@
+# Flat YAML-style config parsed by the agent without external packages.
+addr: ":8081"
+agent_name: "living-room-pi"
+auth_token: "change-me-agent-token"
+mpd_host: "127.0.0.1"
+mpd_port: 6600
+mpc_path: "/usr/bin/mpc"
+sudo_path: "/usr/bin/sudo"
+systemctl_path: "/usr/bin/systemctl"
+reboot_path: "/usr/sbin/reboot"
+command_timeout: "5s"

@@ -1,0 +1,95 @@
+# Operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Editor and IDE state
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+**/local.properties
+**/key.properties
+**/*.keystore
+**/*.jks
+*.pem
+*.key
+*.crt
+
+# Logs, databases, and runtime state
+*.log
+*.pid
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+/data/
+/tmp/
+
+# Build outputs
+/bin/
+/dist/
+/coverage/
+
+# Go
+*.test
+coverage.out
+/vendor/
+
+# Dart, Flutter, and Pub
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/build/
+**/doc/api/
+app.*.symbols
+app.*.map.json
+
+# Android
+**/.gradle/
+**/captures/
+**/.cxx/
+**/app/debug/
+**/app/profile/
+**/app/release/
+
+# iOS and macOS generated files
+**/Pods/
+**/.symlinks/
+**/Flutter/ephemeral/
+**/Flutter/.last_build_id
+**/Flutter/App.framework
+**/Flutter/Flutter.framework
+**/Flutter/Flutter.podspec
+**/Flutter/Generated.xcconfig
+**/Flutter/flutter_export_environment.sh
+**/Flutter/app.flx
+**/Flutter/app.zip
+**/Flutter/flutter_assets/
+**/ServiceDefinitions.json
+**/DerivedData/
+**/xcuserdata/
+
+# Linux, Windows, and CMake generated files
+**/CMakeCache.txt
+**/CMakeFiles/
+**/cmake_install.cmake
+**/Makefile.tmp
+**/runner/Debug/
+**/runner/Release/

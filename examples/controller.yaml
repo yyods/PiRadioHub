@@ -1,0 +1,8 @@
+# Flat YAML-style config parsed by the controller without external packages.
+addr: ":8000"
+database_path: "./piradiohub.db"
+migrations_dir: "./migrations"
+auth_token: "change-me-app-token"
+agent_token: "change-me-agent-token"
+agent_timeout: "5s"
+poll_interval: "60s"

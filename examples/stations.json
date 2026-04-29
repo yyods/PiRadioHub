@@ -1,0 +1,14 @@
+[
+  {
+    "name": "BBC World Service",
+    "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+    "category": "News",
+    "favorite": true
+  },
+  {
+    "name": "SomaFM Groove Salad",
+    "url": "https://ice1.somafm.com/groovesalad-128-mp3",
+    "category": "Ambient",
+    "favorite": false
+  }
+]

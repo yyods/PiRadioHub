@@ -1,0 +1,1 @@
+ALTER TABLE devices ADD COLUMN last_station_id INTEGER REFERENCES stations(id) ON DELETE SET NULL;
